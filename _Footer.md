@@ -1,1 +1,1 @@
-[/routing](/Routing)
+[/routing](https://github.com/sinkaroid/jandapress/wiki/Routing)
